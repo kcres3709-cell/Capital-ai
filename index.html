@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAPITAL IA</title>
+<style>
+body {
+  background: #101827;
+  color: white;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+h1 { color: #45d6a0; }
+.panel {
+  background: #1d293b;
+  padding: 20px;
+  border-radius: 14px;
+  margin-bottom: 15px;
+}
+.dato { font-size: 28px; font-weight: bold; }
+.verde { color: #45d6a0; }
+button {
+  background: #45d6a0;
+  border: 0;
+  padding: 14px;
+  border-radius: 8px;
+  width: 100%;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+<h1>CAPITAL IA</h1>
+<p>Tu asistente inteligente de inversiones</p>
+
+<div class="panel">
+<h3>Capital disponible</h3>
+<div class="dato">100 USDT</div>
+<p>Saldo ficticio para pruebas</p>
+</div>
+
+<div class="panel">
+<h3>Configuración</h3>
+<p class="verde">● Simulación activa</p>
+<p>Plataforma: Binance</p>
+<p>Riesgo: Moderado</p>
+<p>Operaciones reales: Desactivadas</p>
+</div>
+
+<div class="panel">
+<h3>Análisis del mercado</h3>
+<p id="estado">Esperando análisis...</p>
+<button onclick="analizar()">Analizar mercado</button>
+</div>
+
+<script>
+function analizar() {
+ document.getElementById("estado").textContent =
+ "Prueba completada. No se realizaron operaciones.";
+}
+</script>
+</body>
+</html>
